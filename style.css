@@ -1,0 +1,127 @@
+/* PRESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Open Sans", sans-serif;
+  color: #1B1B1B;
+}
+h1 {
+  font-size: 36px; 
+}
+
+h2 {
+  font-size: 32px; 
+}
+
+h3 {
+  font-size: 28px; 
+  margin: 20px 0 4px;
+}
+
+p, #headline-paragraph{
+  font-size: 16px; 
+  color: #333333;
+
+}
+
+img {
+  border-radius: 28px;
+}
+
+body {
+  background-color: #F5F4F0;
+}
+
+#page { 
+  width: 1120px;
+  margin: 88px auto 65px;
+}
+
+/* HEADER */
+.headline-paragraph { 
+  text-transform: uppercase;
+  color: #E1624F;
+  font-weight: bold;
+}
+
+h1 {
+  margin: 8px 0 40px;
+}
+
+/* DESCRIPTION-BUSAN */
+figcaption {
+  text-align: center;
+  padding: 4px 0 40px;
+  color: #333333;
+  font-style: italic;
+}
+
+#busan-city{
+  width: 100%; 
+}
+
+figure {
+  width: 100%;
+}
+
+/* ARTICLE */
+article {
+  border-top: 1px solid #d9d9d9;
+  border-bottom: 1px solid #d9d9d9;
+  padding: 64px 0 40px;
+}
+
+/* HISTORY-LOVERS */
+.history-lovers {
+  margin-bottom: 64px;
+}
+.history-lovers .headline-paragraph {
+  margin-bottom: 2px;
+}
+
+.history-lovers p + h2 {
+  margin-bottom: 8px;
+}
+
+/* LIST-OF-PLACES */
+
+.paragraph-about-destination {
+  margin-bottom: 30px;
+}
+
+.good-for {
+  font-weight: bold;
+}
+
+ul {
+  padding-left: 30px;
+  margin: 3px 0 40px;
+  font-weight: bold;
+}
+
+.history {
+  color: #0C51A7;
+}
+
+.list-of-good-for #first {
+  color: #591B98;
+}
+
+.list-of-good-for #second { 
+  color: #E5245E;
+}
+
+.list-of-good-for #third {
+  color: #E95E10;
+}
+
+ /* FOOTER */
+
+ footer {
+  text-align: center;
+  margin-bottom: 48px;
+  font-weight: bold;
+ }
+
+
